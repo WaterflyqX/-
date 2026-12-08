@@ -1,16 +1,16 @@
 {
-  "keys": [
+  "accounts": [
     {
-      "key": "XYRE-BETA",
+      "login": "srimakaka",
+      "pass": "hitler",
       "status": "active",
-      "expires": "2027-01-01",
-      "work": "yes"
+      "work": true
     },
     {
-      "key": "TEST-XYRE-EPTA",
+      "login": "TEST-XYRE-EPTA",
+      "pass": null,
       "status": "banned",
-      "expires": null,
-      "work": "no"
+      "work": false
     }
   ]
 }
